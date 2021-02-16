@@ -1,5 +1,3 @@
-# postgres-cdc-projects
-
 Here are some projects that will let you do replication from PostgreSQL to Kafka.
 
 NB. Last commit dates are not current, but at time of last edit. 
