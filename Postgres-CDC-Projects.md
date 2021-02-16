@@ -1,5 +1,4 @@
 # postgres-cdc-projects
-**List of projects for getting data streams out of PostgreSQL**
 
 Here are some projects that will let you do replication from PostgreSQL to Kafka.
 
