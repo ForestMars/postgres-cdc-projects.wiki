@@ -1,1 +1,1 @@
-Mainly CDCs supporting Postgres.
+**List of projects for getting data streams out of PostgreSQL**
